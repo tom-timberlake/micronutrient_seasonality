@@ -1,0 +1,76 @@
+position,Variable name,Variable type,isnumeric,format,Value labels,Variable labels,Obs,Unique,Mean,Min,Max
+1,number,int,1,%10.0g,,Number,210,210,247.2524,138,381
+2,formid,str36,0,%36s,,Ford ID,210,210,.,.,.
+3,intv_barcode,str7,0,%12s,,Interviewer barcode,210,10,.,.,.
+4,hh_barcode,str15,0,%15s,,Household barcode,210,210,.,.,.
+5,hhid_census,str5,0,%9s,,HHID from Census,210,208,.,.,.
+6,check_census_info,byte,1,%12.0g,check_census_info,Check census info,210,2,1.038095,1,2
+7,ward_number,byte,1,%10.0g,,Ward number,210,7,4.204762,1,7
+8,ask_hh_head,byte,1,%12.0g,ask_hh_head,Confirm HH head,210,1,1,1,1
+9,info_sheet,byte,1,%12.0g,info_sheet,Info sheet read,210,1,1,1,1
+10,hh_head_consent,byte,1,%12.0g,hh_head_consent,HH head consent,210,1,1,1,1
+11,caste,byte,1,%12.0g,caste,Caste,210,4,1.142857,1,4
+12,home_language,byte,1,%12.0g,home_language,Language spoken at home,210,3,1.17619,1,3
+13,main_source,byte,1,%12.0g,main_source,Main source of staple food at the household,210,4,2.980952,2,5
+14,hh_living_away,byte,1,%12.0g,hh_living_away,"Anyone from the household currently living, working or studying outside of Jumla",210,4,1.285714,1,4
+15,hh_remittances,byte,1,%12.0g,hh_remittances,anyone from household currently sending remittances to the HH,20,2,1.5,1,2
+16,hh_remittances_responsible,byte,1,%12.0g,hh_remittances_responsible,Remittance ends up in whose hands,10,4,2.3,1,4
+17,own_land,byte,1,%12.0g,own_land,Household land ownership,210,1,1,1,1
+18,drinking_source,byte,1,%12.0g,drinking_source,Main source of drinking water,210,4,1.966667,1,4
+19,collect_water_time,byte,1,%10.0g,,Time taken to get water,210,15,9.590476,3,60
+20,toilet_type,byte,1,%12.0g,toilet_type,Type of toilet,210,2,1.971429,1,2
+21,share_toilet,byte,1,%12.0g,share_toilet,Share toilet with other households,204,2,1.210784,1,2
+22,room_number,byte,1,%10.0g,,Number of rooms in the HH,210,11,4.395238,1,11
+23,electricty,byte,1,%12.0g,electricty,Electricity available in the HH,210,3,1.019048,1,3
+24,hh_assets_1,byte,1,%10.0g,,Radio,46,1,1,1,1
+25,hh_assets_2,byte,1,%10.0g,,Television,81,1,1,1,1
+26,hh_assets_3,byte,1,%10.0g,,Smartphone,130,1,1,1,1
+27,hh_assets_4,byte,1,%10.0g,,Push-button mobile phone,178,1,1,1,1
+28,hh_assets_5,byte,1,%10.0g,,Sewing machine,10,1,1,1,1
+29,hh_assets_6,byte,1,%10.0g,,Fridge,0,0,.,.,.
+30,hh_assets_7,byte,1,%10.0g,,Camera,0,0,.,.,.
+31,hh_assets_8,byte,1,%10.0g,,Computer/ laptop,6,1,1,1,1
+32,hh_assets_9,byte,1,%10.0g,,Motor Pump,0,0,.,.,.
+33,hh_assets_10,byte,1,%10.0g,,Cupboard,101,1,1,1,1
+34,hh_assets_11,byte,1,%10.0g,,Bicycle,0,0,.,.,.
+35,hh_assets_12,byte,1,%10.0g,,Motorbike,4,1,1,1,1
+36,hh_assets_13,byte,1,%10.0g,,Tractor,1,1,1,1,1
+37,hh_assets_14,byte,1,%10.0g,,Tempo,0,0,.,.,.
+38,hh_assets_15,byte,1,%10.0g,,Car /taxi/  Jeep,0,0,.,.,.
+39,hh_assets_16,byte,1,%10.0g,,Bus,0,0,.,.,.
+40,hh_assets_17,byte,1,%10.0g,,None of those listed,1,1,1,1,1
+41,transport_access_1,byte,1,%10.0g,,Foot,210,1,1,1,1
+42,transport_access_2,byte,1,%10.0g,,Motorbike,94,1,1,1,1
+43,transport_access_3,byte,1,%10.0g,,Bicycle,4,1,1,1,1
+44,transport_access_4,byte,1,%10.0g,,Bus,190,1,1,1,1
+45,transport_access_5,byte,1,%10.0g,,Tractor,131,1,1,1,1
+46,transport_access_6,byte,1,%10.0g,,Tempo,3,1,1,1,1
+47,transport_access_7,byte,1,%10.0g,,Car,0,0,.,.,.
+48,transport_access_8,byte,1,%10.0g,,Other,0,0,.,.,.
+49,walls_material,byte,1,%12.0g,walls_material,Walls material,210,3,1.014286,1,3
+50,roof_material,byte,1,%12.0g,roof_material,Roof material,210,2,1.290476,1,2
+51,floor_material,byte,1,%12.0g,floor_material,Floor material,210,3,1.161905,1,3
+52,interview_language,byte,1,%12.0g,interview_language,Interview language,210,2,1.033333,1,2
+53,today_text,str16,0,%16s,,Date (nep),210,31,.,.,.
+54,date,str10,0,%10s,,Date,210,31,.,.,.
+55,hh_id,str5,0,%9s,,Household ID,210,208,.,.,.
+56,hh_income,str71,0,%71s,,Hosuehold income,210,9,.,.,.
+57,hh_size,byte,1,%10.0g,,HH size (Census),210,13,6.661905,3,17
+58,hh_survey_status,str7,0,%9s,,HH survey status (Census),210,2,.,.,.
+59,total_participants,byte,1,%10.0g,,Total participants (Census),210,3,3.966667,3,5
+60,sample_adult_f,byte,1,%10.0g,,Sample adult female (Census),210,2,0.9952381,0,1
+61,sample_adult_m,byte,1,%10.0g,,Sample adult male (Census),210,2,0.9761905,0,1
+62,sample_adolescent_f,byte,1,%10.0g,,Sample adolescent female (Census),210,4,1.057143,0,3
+63,sample_underfive,byte,1,%10.0g,,Sample under five (Census),210,3,0.9380952,0,2
+64,hh_income_census,str71,0,%71s,,Hosuehold income (Census),210,9,.,.,.
+65,hhcount,long,1,%10.0g,,HH count for ID,210,202,215667.6,200421,454423
+66,hhid_reg_new,str7,0,%9s,,New HHID,210,210,.,.,.
+67,village_name,str8,0,%9s,,Village,210,10,.,.,.
+68,hh_reg_complete,byte,1,%10.0g,,Hh registration complete,210,1,1,1,1
+69,completed_time,str19,0,%19s,,Completed time,210,210,.,.,.
+70,started_time,str19,0,%19s,,Start time,210,210,.,.,.
+71,username,str7,0,%10s,,Username,210,10,.,.,.
+72,received_on,str19,0,%19s,,Received on,210,210,.,.,.
+73,hq_user,str7,0,%24s,,HQ user,210,10,.,.,.
+74,mergecase_id,str36,0,%36s,,CaseID for merge,210,210,.,.,.
+75,regdate,int,1,%td,,Date of household registration,210,31,22577.11,22562,22816
